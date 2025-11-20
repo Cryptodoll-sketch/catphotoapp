@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>CatPhotoApp</title>
+    <style>
+       * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       }
+
+       body {
+         background-color: #f6f6f6;
+         color: #333;
+         line-height: 1.6;
+         padding: 20px;
+         max-width: 800px;
+         margin: 0 auto;
+       }
+
+       header {
+         text-align: center;
+         margin-bottom: 30px;
+         padding: 20px;
+         background-color: #5a5a5a;
+         color: white;
+         border-radius: 8px;
+         box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+       }
+
+       h1 {
+         font-size: 2.5rem;
+         margin-bottom: 10px;
+         color: #ffcc00;
+       }
+
+       h2 {
+         font-size: 1.8rem;
+         margin: 25px 0 15px;
+         color:#5a5a5a;
+         border-bottom: 2px solid #ffcc00;
+         padding-bottom: 5px;
+       }
+
+       h3 {
+         font-size: 1.4rem;
+         margin: 20px 0 10px;
+         color: #888;
+       }
+
+       p {
+         margin-bottom: 15px;
+         font-size: 1.1rem;
+       }
+
+       hr {
+         border: none;
+         height: 2px;
+         background-color: #eee;
+         margin: 30px 0;
+       }
+
+       .section {
+          background-color: white;
+          padding: 25px;
+          margin-bottom: 25px;
+          border-radius: 8px;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+       }
+
+       ul,ol {
+          margin-left: 25px;
+          margin-bottom: 15px;
+       }
+
+       li {
+           margin-bottom: 8px;
+           font-size: 1.1rem;
+       }
+
+       .checkbox-list {
+          list-style-type: none;
+          margin-left: 0;
+       }
+
+       .checkbox-list li {
+          display: flex;
+          align-items: center;
+          margin-bottom: 10px;
+       }
+
+       .checkbox-list input[type="checkbox"] {
+                             margin-right: 10px;
+                             transform: scale(1.2);
+       }
+
+       strong {
+          font-weight: bold;
+          color: #5a5a5a;
+       }
+
+       footer {
+          text-align: center;
+          margin-top: 40px;
+          padding: 15px;
+          color: #888;
+          font-size: 0.9rem;
+          border-top: 1px solid #eee;
+       }
+
+       @media (max-width: 600px) {
+          body {
+             padding: 10px;
+          }
+
+          h1 {
+             font-size: 2rem;
+          }
+
+          h2 {
+             font-size: 1.5rem;
+          }
+
+          .section {
+             padding: 15px;
+          }
+         }
+       </style>
+</head>
+<body>
+    <header>
+        <h1>CatPhotoApp</h1>
+    </header>
+
+    <main>
+      <section class="section">
+        <h2>Cat Photos</h2>
+        <p> Everyone loves <a href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg">cute cats</a> online!</p>
+        <p>See more <a target="_blank" href="https://freecatphotoapp.com">cat photos </a>in our gallery.</p>
+        <a href="https://freecatphotoapp.com"><img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" alt="A cute orange cat lying on its back"></a>
+      <section>
+            <h2>Cat Lists</h2>
+
+            <h3>Things cats love:</h3>
+            <ul class="checkbox-list">
+                <li><input type="checkbox" checked> Catnip</li>
+                <li><input type="checkbox" checked> Laser pointers</li>
+                <li><input type="checkbox" checked> lasagna</li>
+            </ul>
+            <figure>
+            <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg" alt="A slice of lasagna on a plate."></a>
+             <figcaption> Cats <em>love</em> lasagna </figcaption>
+             </figure>
+            
+             <h3>Top 3 things cats hate:</h3>
+             <ol>
+                <li>Flea treatment</li>
+                <li>Thunder</li>
+                <li>Other cats</li>
+             </ol>
+
+             <figure>
+             <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch">
+             <figcaption> Cats <strong>hate</strong> other cats </figcaption>
+             </figure>
+             </section>
+         </main>
+         <footer>
+            <p>No Copyright - <a href="https://www.freecodecamp.org">freeCodeCamp.org</a></p>
+            </footer>
+</body>
+</html>
+
